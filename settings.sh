@@ -35,7 +35,7 @@ PACKAGES=(
 	libgcrypt lib32-libgcrypt ncurses lib32-ncurses ocl-icd lib32-ocl-icd
 	libxcrypt-compat lib32-libxcrypt-compat libva lib32-libva sqlite lib32-sqlite
 	gtk3 lib32-gtk3 vulkan-icd-loader lib32-vulkan-icd-loader
-	sdl2-compat vkd3d lib32-vkd3d libgphoto2
+	sdl2-compat sdl3 vkd3d lib32-vkd3d libgphoto2
 	libnm lib32-libnm
 	cabextract wget gamemode lib32-gamemode mangohud lib32-mangohud
 	# development
