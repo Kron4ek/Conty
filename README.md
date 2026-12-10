@@ -36,7 +36,6 @@ In its default release, it includes, among others, these apps:
 [RetroArch](https://www.retroarch.com),
 [DuckStation](https://www.duckstation.org/),
 [PCSX2 PlayStation 2 emulator](https://pcsx2.net),
-[Sunshine](https://github.com/LizardByte/Sunshine),
 [Genymotion](https://www.genymotion.com/),
 [OBS Studio](https://obsproject.com/),
 [OpenJDK](https://en.wikipedia.org/wiki/OpenJDK),
