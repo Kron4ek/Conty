@@ -17,13 +17,13 @@ script_dir="$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")"
 # Set to true to compile dwarfs instead of squashfuse
 build_dwarfs="${build_dwarfs:-false}"
 
-squashfuse_version="0.5.2"
-bwrap_version="0.11.1"
-lz4_version="1.10.0"
-zstd_version="1.5.7"
-squashfs_tools_version="4.6.1"
+squashfuse_version="0.6.5"
+bwrap_version="0.13.1"
+lz4_version="1.11.0"
+zstd_version="1.6.0"
+squashfs_tools_version="4.7.5"
 unionfs_fuse_version="3.3"
-busybox_version="1.36.1"
+busybox_version="1.38.0"
 bash_version="5.2.37"
 
 if command -v clang; then
